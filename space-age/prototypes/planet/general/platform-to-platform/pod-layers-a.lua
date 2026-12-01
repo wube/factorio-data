@@ -51,7 +51,8 @@ local pod_layers = pfunctions.conc3(
       ]
     ]]--
       { timestamp=0,   offset_rate = 0, offset_rate_t = 0 },
-      { timestamp=400, offset_rate = 0, offset_rate_t = 1 },
+      { timestamp=300, offset_rate = 0, offset_rate_t = 0.435 },
+      { timestamp=400, offset_rate = 1.16, offset_rate_t = -0.16 },
 
       { timestamp=150, tilt = 0  },
       { timestamp=180, tilt = 0 , tilt_t = 0.03  },

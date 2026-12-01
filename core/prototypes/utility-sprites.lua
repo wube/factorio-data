@@ -1550,8 +1550,8 @@ data:extend(
     {
       filename = "__core__/graphics/clone-editor-icon.png",
       priority = "medium",
-      width = 64,
-      height = 64,
+      width = 128,
+      height = 128,
       flags = {"icon"}
     },
     scripting_editor_icon =
@@ -1598,8 +1598,8 @@ data:extend(
     {
       filename = "__core__/graphics/entity-editor-icon.png",
       priority = "medium",
-      width = 64,
-      height = 64,
+      width = 128,
+      height = 128,
       flags = {"icon"}
     },
     item_editor_icon =

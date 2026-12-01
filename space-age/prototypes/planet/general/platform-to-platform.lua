@@ -1,6 +1,6 @@
 
 local procession_style = require("__base__/prototypes/planet/procession-style")
-local spaceLayers = require("__space-age__/prototypes/planet/general/platform-to-planet/space-layers")
+local spaceLayers = require("__space-age__/prototypes/planet/general/platform-to-platform/space-layers")
 local podLayersA = require("__space-age__/prototypes/planet/general/platform-to-platform/pod-layers-a")
 local podLayersB = require("__space-age__/prototypes/planet/general/platform-to-platform/pod-layers-b")
 local podLayersI = require("__space-age__/prototypes/planet/general/platform-to-platform/pod-layers-i")

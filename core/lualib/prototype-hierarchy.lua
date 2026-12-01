@@ -355,6 +355,7 @@ local hierarchy =
   ["recipe"] = {},
   ["remote-controller"] = {},
   ["resource-category"] = {},
+  ["rotated-animation"] = {},
   ["shortcut"] = {},
   ["sound"] = {},
   ["space-connection"] = {},

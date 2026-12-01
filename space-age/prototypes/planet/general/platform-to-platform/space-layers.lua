@@ -41,7 +41,7 @@ space_layers.intermezzo =
     frames =
     {
       { timestamp = 0 , offset = { 0.0, 0.0 } },
-      { timestamp = 50, offset = { 0.8 * 1.28 * intermezzo_rate, -0.8 * intermezzo_rate } }
+      { timestamp = 50, offset = { -1.25 * intermezzo_rate, 0.0 } }
     }
   }
 }
@@ -53,30 +53,16 @@ space_layers.arrival =
     name = "space paralax stars",
     render_layer = "floor",
     secondary_draw_order = -20,
-
     texture_relative_to = "spawn-origin",
     distance_traveled_strength = { 0.0, 0.0 },
     pod_movement_strength = { 0.8, 0.8 },
     inherit_from = "procession-stars-bg",
-    is_cloud_effect_advanced = true,
-    end_time = 290,
-
     world_size = { 1024, 1024 },
     graphic = { type = "location-catalogue", catalogue_id = procession_graphic_catalogue.planet_stars_background },
-    mask_graphic = { type = "location-catalogue", catalogue_id = procession_graphic_catalogue.planet_cloudscape_mask },
-    effect =
-    {
-      style = "horizontal-stripe",
-      relative_to = "pod"
-    },
     frames =
     {
-      { timestamp = 0, effect_scale_min = 1.3 },
-      { timestamp = 0, effect_scale_max = 1.7 },
-      { timestamp = 0, effect_shift = {0, 0} },
-      { timestamp = 400, effect_shift = {0, 3} },
-      { timestamp = 150, effect_shift_rate = 0 },
-      { timestamp = 300, effect_shift_rate = 1 },
+      { timestamp = 50, opacity = 1.00 },
+      { timestamp = 150, opacity = 0.00 },
     }
   }
 }

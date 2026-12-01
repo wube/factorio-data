@@ -3018,7 +3018,9 @@ data:extend
             {
               {
                 type = "create-explosion",
-                entity_name = "explosion-gunshot"
+                entity_name = "explosion-gunshot",
+                offsets = {{0, -1}},
+                rotate_offsets = true
               }
             },
             target_effects =
@@ -4170,7 +4172,9 @@ data:extend
             {
               {
                 type = "create-explosion",
-                entity_name = "explosion-gunshot"
+                entity_name = "explosion-gunshot",
+                offsets = {{0, -1}},
+                rotate_offsets = true
               }
             },
             target_effects =

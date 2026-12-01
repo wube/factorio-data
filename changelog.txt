@@ -1,4 +1,53 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.1.26
+Date: 01. 12. 2026
+  Minor Features:
+    - [space-age] Added the option for the character to travel between space platforms in the same orbit.
+    - [space-age] Space platform hub circuit network requests can be set to request from the planet, platforms or all. (https://forums.factorio.com/134822)
+    - Added extremely experimental support for non-blocking saving on Windows. 3rd party antiviruses will likely cause it to fail.
+  Changes:
+    - Non-rolling-stock vehicles now can be marked for deconstruction with a deconstruction planner if explicitly whitelisted. (https://forums.factorio.com/118929)
+    - Changed the map editor entities icon to use the newer assembling machine image. (https://forums.factorio.com/136972)
+    - Changed autoplace control limits from 255 to 65535. (https://forums.factorio.com/136970)
+    - Crafting machine GUIs will cap the input fluid amounts to the machine's actual input fluid volume.
+    - Crafting machine GUIs will show only the portion of the output fluid which is "inside" of the crafter.
+  Bugfixes:
+    - Fixed that modded agricultural towers did not show some module effects in their description. (https://forums.factorio.com/136974)
+    - Fixed that removing ghost equipment from ghost grids did not work correctly. (https://forums.factorio.com/136904)
+    - Fixed a performance issue related to gatering unit groups that can't path-find. (https://forums.factorio.com/136867)
+    - Fixed that super force building by dragging over existing entities of the same kind marked the entity the drag started on (and the following ones) for deconstruction,
+      leaving the row shifted by a tile.
+    - Fixed a crash when blueprint_position_relative_to_grid was set on a blueprint without blueprint_snap_to_grid. (https://forums.factorio.com/115726)
+    - Fixed that mods could set blueprint_snap_to_grid on an empty blueprint.
+    - Fixed that the shotgun muzzle flash was drawn on the character instead of at the end of the barrel. (https://forums.factorio.com/126095)
+    - Fixed that territories could be created without segmented_units feature flag. (https://forums.factorio.com/136933)
+    - Fixed that space platforms scheduled for deletion could still request items. (https://forums.factorio.com/136981)
+    - Fixed a rare crash when robots build heat pipes.
+    - Fixed that crafting machine tooltips would not show the same output fluid amounts as their corresponding GUIs.
+    - Fixed that stuck hand crafting would duplicate some items. (https://forums.factorio.com/137033)
+    - Fixed that Mac specific key bindings were lost when synced to non-Mac. (https://forums.factorio.com/103345)
+    - Fixed that script rendering using 'use_target_orientation' on units didn't follow the visual orientation.
+    - Fixed that at some resolutions and display scale the rocket launch clouds didn't render correctly. (https://forums.factorio.com/118904)
+    - Fixed a crash when loading a menu simulation save file with custom GUI elements. (https://forums.factorio.com/136862)
+    - Fixed that undoing a fast-replace of an entity with modules didn't restore the modules. (https://forums.factorio.com/136976)
+    - Fixed that a visible camera widget with different daytime changed daytime state for some tile effects. (https://forums.factorio.com/136325)
+    - Fixed that undo with instant blueprint building (in editor) didn't preserve direction of assembling machines with recipe set by circuit network. (https://forums.factorio.com/136477)
+    - Fixed that turret damage tooltips didn't show added damage modifiers well. (https://forums.factorio.com/133929)
+    - Fixed missing locale for modifier in PvP scenario. (https://forums.factorio.com/137086)
+    - Fixed FPS issues when many decoratives were on screen and the player was zoomed out. (https://forums.factorio.com/137010)
+  Modding:
+    - Added CreateEntityTriggerEffectItem::rotate_offsets.
+    - Added RotatedAnimationPrototype.
+    - LocomotivePrototype, CarPrototype and SpiderVehiclePrototype support electric energy source.
+  Scripting:
+    - Added LuaRendering::draw_bitmap().
+    - Added LuaControl::open_prototype_explorer_gui().
+    - Added LuaGuiElement::get_tag(), set_tag(), remove_tag(), and get_tag_names().
+    - Added LuaPlayer::travel_to_space_platform().
+    - Added LuaSpacePlatformHubControlBehavior::request_from read/write.
+    - LuaRendering::draw_animation accepts rotated animations, the direction drawn follows the orientation of the render object.
+    - Added support for "dont-show-but-allow-scroll" scroll policy to scroll-pane.
+---------------------------------------------------------------------------------------------------
 Version: 2.1.25
 Date: 16. 11. 2026
   Minor Features:
